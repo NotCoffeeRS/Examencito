@@ -1,0 +1,15 @@
+C:\Examen\application\obj\Debug\net10.0\application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Examen\application\obj\Debug\net10.0\application.AssemblyInfoInputs.cache
+C:\Examen\application\obj\Debug\net10.0\application.AssemblyInfo.cs
+C:\Examen\application\obj\Debug\net10.0\application.csproj.CoreCompileInputs.cache
+C:\Examen\application\obj\Debug\net10.0\application.csproj.AssemblyReference.cache
+C:\Examen\application\bin\Debug\net10.0\application.deps.json
+C:\Examen\application\bin\Debug\net10.0\application.dll
+C:\Examen\application\bin\Debug\net10.0\application.pdb
+C:\Examen\application\bin\Debug\net10.0\core.dll
+C:\Examen\application\bin\Debug\net10.0\core.pdb
+C:\Examen\application\obj\Debug\net10.0\applicat.45FA8C82.Up2Date
+C:\Examen\application\obj\Debug\net10.0\application.dll
+C:\Examen\application\obj\Debug\net10.0\refint\application.dll
+C:\Examen\application\obj\Debug\net10.0\application.pdb
+C:\Examen\application\obj\Debug\net10.0\ref\application.dll

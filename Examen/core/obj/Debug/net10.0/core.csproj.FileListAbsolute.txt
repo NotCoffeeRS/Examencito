@@ -1,0 +1,11 @@
+C:\Examen\core\bin\Debug\net10.0\core.deps.json
+C:\Examen\core\bin\Debug\net10.0\core.dll
+C:\Examen\core\bin\Debug\net10.0\core.pdb
+C:\Examen\core\obj\Debug\net10.0\core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Examen\core\obj\Debug\net10.0\core.AssemblyInfoInputs.cache
+C:\Examen\core\obj\Debug\net10.0\core.AssemblyInfo.cs
+C:\Examen\core\obj\Debug\net10.0\core.csproj.CoreCompileInputs.cache
+C:\Examen\core\obj\Debug\net10.0\core.dll
+C:\Examen\core\obj\Debug\net10.0\refint\core.dll
+C:\Examen\core\obj\Debug\net10.0\core.pdb
+C:\Examen\core\obj\Debug\net10.0\ref\core.dll
